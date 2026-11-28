@@ -1,0 +1,13 @@
+{
+  "name": "agentic-base",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reusable Antigravity agentic coding base template. Adapt scripts and dependencies to your chosen stack.",
+  "scripts": {
+    "dev": "echo \"Configure dev command for your chosen stack\"",
+    "build": "echo \"Configure build command for your chosen stack\"",
+    "lint": "echo \"Configure lint command for your chosen stack\"",
+    "test": "echo \"Configure unit/integration test command for your chosen stack\"",
+    "test:e2e": "echo \"Configure E2E test command for your chosen stack\""
+  }
+}
